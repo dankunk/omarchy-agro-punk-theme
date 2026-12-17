@@ -79,11 +79,21 @@ another shade on an ASUS keyboard before changing the file:
 asusctl aura effect static -c 1f5200
 ```
 
+## Lock screen
+
+![Agro Punk disk-unlock screen](preview-unlock.png)
+
+The disk-unlock screen shows the OMARCHY wordmark in the theme's moss green
+(`#7da943`) on its near-black background. On Omarchy 4 the boot splash draws this
+from `colors.toml`. The theme also ships `unlock.png` and `preview-unlock.png`, so
+Omarchy 3 installs list it under **Style › Unlock**.
+
 ## What's included
 
 - `colors.toml`: the palette
 - `keyboard.rgb`: the keyboard backlight color
 - `backgrounds/`: five illustrated wallpapers and two Omarchy logo wallpapers
+- `unlock.png`, `preview-unlock.png`: the green OMARCHY wordmark for the unlock screen
 - `preview.png`: the theme picker preview
 - `screenshots/`: the omarchy.org gallery image and the wallpaper overview
 
