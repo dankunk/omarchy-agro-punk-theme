@@ -82,6 +82,11 @@ The theme ships a [`keyboard.rgb`](keyboard.rgb) of `#1f5200`, a dim, deep field
 Omarchy applies it automatically on supported RGB keyboards: ASUS ROG (through
 `asusctl`), Razer laptops, and the Framework Laptop 16.
 
+If you install from the theme marketplace, `keyboard.rgb` may not come along: the
+marketplace only installs the palette, wallpapers and preview. The keys then take the
+accent, `#8aa84a`, instead. Installing with the `omarchy theme install` command above
+keeps it.
+
 On ASUS and Razer keyboards the color is sent as-is, so the dark value really dims the
 keys. The Framework 16 uses only the hue and saturation, at full brightness. To try
 another shade on an ASUS keyboard:
