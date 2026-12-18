@@ -2,10 +2,10 @@
 
 > *Farm machinery, gone feral. Storm light over the fields, greenhouses glowing in the rain.*
 
-A dark, moss-and-olive theme for [Omarchy](https://omarchy.org), built around a set of
-original painterly wallpapers: abandoned drones, a combine harvester left in the
-wheat, a radio tower over ploughed fields, and greenhouses growing on a rusted
-elevated railway.
+A dark, earthy theme for [Omarchy](https://omarchy.org), built around a set of original
+painterly wallpapers: abandoned drones, a combine harvester left in the wheat, a radio
+tower over ploughed fields, and greenhouses growing on a rusted elevated railway. The
+palette stays in moss, wheat and sage, with rust orange and storm blue saved for accents.
 
 ![Agro Punk desktop](preview.png)
 
@@ -16,12 +16,17 @@ omarchy theme install https://github.com/dankunk/omarchy-agro-punk-theme
 ```
 
 Or open the Omarchy menu (`Super + Space`), choose **Install › Style › Theme**, and
-paste the URL above.
+paste the URL above. Switch themes with `Super + Ctrl + T`, and keep it up to date with
+`omarchy theme update`.
 
-Cycle through the wallpapers with `Super + Ctrl + Space`, or:
+### Rounded corners
+
+Agro Punk is made to be used with rounded window corners, as in the preview. A theme
+installed from a repository can't set them, so turn them on yourself under
+**Appearance › Window Corners › Rounded**, or:
 
 ```bash
-omarchy theme bg next
+omarchy hyprland corners rounded
 ```
 
 ## Wallpapers
@@ -30,7 +35,7 @@ omarchy theme bg next
 
 | # | File | Scene |
 |---|---|---|
-| 1 | `1-greenhouse.jpg` | A lit greenhouse on a wet back road (default) |
+| 1 | `1-greenhouse.jpg` | A lit greenhouse on a wet back road (the default) |
 | 2 | `2-harvester.jpg` | A combine harvester left standing in the wheat |
 | 3 | `3-drone.jpg` | A crop drone grounded and overgrown in the field |
 | 4 | `4-tower.jpg` | A radio tower with green beacons over ploughed rows |
@@ -38,32 +43,38 @@ omarchy theme bg next
 | 6 | `6-omarchy.png` | The Omarchy wordmark in the theme's accent |
 | 7 | `7-omarchy-mark.png` | The Omarchy mark in the theme's accent |
 
-The illustrations are 3840×2400 (16:10) JPEGs at quality 92 with full chroma, so they
-stay sharp on 4K and 16:10 laptop screens while keeping the download around 10 MB.
+Cycle through them with `Super + Ctrl + Space`, or `omarchy theme bg next`. The
+illustrations are 3840×2400 (16:10) JPEGs at quality 92, sharp on 4K and 16:10 laptop
+screens while keeping the whole download around 10 MB.
 
 ## Palette
 
-The palette was pulled from the wallpapers with [Aether](https://github.com/bjarneo/aether)
-and refined in Aether. Omarchy builds every app's colors from [`colors.toml`](colors.toml):
-terminals, Neovim, btop, the shell, Hyprland borders, the boot splash, the login screen
-and the rest.
+The palette started from colors [Aether](https://github.com/bjarneo/aether) pulled from
+the wallpapers and was then tuned by hand. Omarchy builds every app's colors from
+[`colors.toml`](colors.toml): terminals, Neovim, VS Code, btop, the shell, Hyprland
+borders, the boot splash and the login screen.
 
 | Role | Color | |
 |---|---|---|
-| Background | `#090d02` | Near-black with a green cast |
-| Foreground | `#b6bbaf` | Lichen grey, 10:1 on the background |
-| Accent | `#7da943` | Greenhouse moss |
-| Selection | `#22251b` | |
-| Cyan | `#53aa72` | Beacon green |
-| Red / Yellow / Green | `#917d14` / `#768140` / `#9e9621` | Rust gold, olive, wheat |
+| Background | `#0b0f06` | Olive black |
+| Foreground | `#c2c6b0` | Lichen grey, 11:1 on the background |
+| Accent / green | `#8aa84a` | Greenhouse moss |
+| Yellow | `#c8b46a` | Wheat |
+| Magenta | `#78a07a` | Sage, so keywords stay green |
+| Red | `#c0623a` | Rust, for errors and deleted lines |
+| Orange | `#d08a4a` | Burnt orange |
+| Cyan | `#8fb4c8` | Rain-light blue |
+| Blue | `#6181a8` | Storm navy |
 
-**A note on terminal colors:** the whole palette stays in greens, olives and golds, so
-there's no true red. Errors and deleted lines in `git diff` show up as a rusty gold
-rather than red. If you want them to stand out more, Git can add a style:
+Greens and wheat carry most of the text. Rust marks errors and removals, and the two
+blues pick out imports, functions and parameters, so the screen stays grounded with a
+few clear accents.
 
-```bash
-git config --global color.diff.old "red bold"
-```
+## Boot and unlock screen
+
+Omarchy's boot splash, with its disk-unlock prompt, and the login screen take the
+theme's background, foreground, accent and red, so they come up in olive black with the
+OMARCHY wordmark in moss green. Nothing extra is needed.
 
 ## Keyboard backlight
 
@@ -73,29 +84,19 @@ Omarchy applies it automatically on supported RGB keyboards: ASUS ROG (through
 
 On ASUS and Razer keyboards the color is sent as-is, so the dark value really dims the
 keys. The Framework 16 uses only the hue and saturation, at full brightness. To try
-another shade on an ASUS keyboard before changing the file:
+another shade on an ASUS keyboard:
 
 ```bash
 asusctl aura effect static -c 1f5200
 ```
-
-## Lock screen
-
-![Agro Punk disk-unlock screen](preview-unlock.png)
-
-The disk-unlock screen shows the OMARCHY wordmark in the theme's moss green
-(`#7da943`) on its near-black background. On Omarchy 4 the boot splash draws this
-from `colors.toml`. The theme also ships `unlock.png` and `preview-unlock.png`, so
-Omarchy 3 installs list it under **Style › Unlock**.
 
 ## What's included
 
 - `colors.toml`: the palette
 - `keyboard.rgb`: the keyboard backlight color
 - `backgrounds/`: five illustrated wallpapers and two Omarchy logo wallpapers
-- `unlock.png`, `preview-unlock.png`: the green OMARCHY wordmark for the unlock screen
-- `preview.png`: the theme picker preview
-- `screenshots/`: the omarchy.org gallery image and the wallpaper overview
+- `preview.png`: the screenshot the theme switcher and the theme marketplace show
+- `screenshots/`: a smaller gallery screenshot and the wallpaper overview
 
 ## License
 
