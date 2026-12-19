@@ -7,7 +7,7 @@ painterly wallpapers: abandoned drones, a combine harvester left in the wheat, a
 tower over ploughed fields, and greenhouses growing on a rusted elevated railway. The
 palette stays in moss, wheat and sage, with rust orange and storm blue saved for accents.
 
-![Agro Punk desktop](preview.png)
+![Agro Punk desktop: cliamp's Ethereal visualizer and a palette summary over the greenhouse wallpaper](preview.png)
 
 ## Install
 
